@@ -1,0 +1,1 @@
+/usr/bin/c++  -O2 -rdynamic "CMakeFiles/eraser-ac.dir/eraser-AC.cpp.o" -o eraser-ac  ../libEraser.a 

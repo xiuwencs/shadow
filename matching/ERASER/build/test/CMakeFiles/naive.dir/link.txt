@@ -1,0 +1,1 @@
+/usr/bin/c++  -O2 -rdynamic CMakeFiles/naive.dir/naive.cpp.o -o naive  ../libEraser.a 

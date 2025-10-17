@@ -1,0 +1,1 @@
+/usr/bin/c++  -O2 -rdynamic CMakeFiles/eraser.dir/eraser.cpp.o -o eraser  ../libEraser.a 

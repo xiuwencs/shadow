@@ -1,0 +1,1 @@
+/usr/bin/c++  -O2 -rdynamic CMakeFiles/twins.dir/twins.cpp.o -o twins  ../libEraser.a 

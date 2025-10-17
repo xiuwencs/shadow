@@ -1,0 +1,2 @@
+/usr/bin/ar qc libEraser.a CMakeFiles/Eraser.dir/src/ac.cpp.o CMakeFiles/Eraser.dir/src/dfa.cpp.o "CMakeFiles/Eraser.dir/src/eraser-AC.cpp.o" CMakeFiles/Eraser.dir/src/eraser.cpp.o CMakeFiles/Eraser.dir/src/sdch.cpp.o CMakeFiles/Eraser.dir/src/twins.cpp.o CMakeFiles/Eraser.dir/src/utils.cpp.o
+/usr/bin/ranlib libEraser.a

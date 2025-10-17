@@ -1,0 +1,12 @@
+/home/hf/eraser/matching/eraser/build/CMakeFiles/Eraser.dir
+/home/hf/eraser/matching/eraser/build/CMakeFiles/edit_cache.dir
+/home/hf/eraser/matching/eraser/build/CMakeFiles/rebuild_cache.dir
+/home/hf/eraser/matching/eraser/build/test/CMakeFiles/eraser.dir
+/home/hf/eraser/matching/eraser/build/test/CMakeFiles/eraser-ac.dir
+/home/hf/eraser/matching/eraser/build/test/CMakeFiles/naive.dir
+/home/hf/eraser/matching/eraser/build/test/CMakeFiles/naive-ac.dir
+/home/hf/eraser/matching/eraser/build/test/CMakeFiles/sdch-ac.dir
+/home/hf/eraser/matching/eraser/build/test/CMakeFiles/twins.dir
+/home/hf/eraser/matching/eraser/build/test/CMakeFiles/testDFA.dir
+/home/hf/eraser/matching/eraser/build/test/CMakeFiles/edit_cache.dir
+/home/hf/eraser/matching/eraser/build/test/CMakeFiles/rebuild_cache.dir
